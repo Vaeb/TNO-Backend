@@ -3448,7 +3448,8 @@ export const npCharacters: NpCharacters = {
         { name: '[Deputy] Jenny Hall', factions: ['Police'], nicknames: [reg(/\bje\S{1,3}y/)], displayName: 1 },
     ],
     ninjajessica: [
-        { name: 'Ember Quinn', factions: ['Clowns', 'DoJ'], displayName: 0 },
+        { name: 'Ember Quinn', displayName: 0 },
+        { name: 'Ember Bell', factions: ['Clowns', 'DoJ'], displayName: 0 },
     ],
     nismodoma: [
         { name: 'Tony Leung', nicknames: [], displayName: 1 },
@@ -4054,7 +4055,8 @@ export const npCharacters: NpCharacters = {
         { name: 'Ell LeFant', displayName: 0 },
     ],
     royalcreates: [
-        { name: 'Wendy Thomas', factions: ['Clowns'], displayName: 0 },
+        { name: 'Wendy Thomas', displayName: 0 },
+        { name: 'Wendy Mond', factions: ['Clowns'], displayName: 0 },
     ],
     RudeNoodleNPC: [
         { name: 'Tee Veeman' },
@@ -4162,6 +4164,9 @@ export const npCharacters: NpCharacters = {
     ],
     scotism: [
         { name: 'Mike Baldwin', displayName: 0 },
+    ],
+    ScratchRP: [
+        { name: 'Barnabas Beckenbauer', factions: ['Police'], displayName: 0 },
     ],
     ScytheX: [
         { name: 'Frankie Lorenzo', factions: ['GSF'], displayName: 0 },
@@ -4597,7 +4602,8 @@ export const npCharacters: NpCharacters = {
         { name: 'Hilda Bulking' },
     ],
     sunstonefire: [
-        { name: 'Etta Hawthorne', factions: ['DoJ', 'Order'], displayName: 0 },
+        { name: 'Etta Hawthorne', displayName: 0 },
+        { name: 'Etta Maplethorne', factions: ['DoJ', 'Order'], displayName: 0 },
     ],
     SuperBunneh: [
         { name: '[EMS] Mila Smoak', factions: ['Medical'] },
