@@ -513,7 +513,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Ravi Ravson', displayName: 0 },
     ],
     bananahead_og: [
-        { name: 'Nana Banana', factions: ['Collective', 'HK Pawn'], displayName: 0 },
+        { name: 'Nana Banana', factions: ['HK Pawn'], displayName: 0 },
     ],
     Bananalover115: [
         { name: 'Mamaita "Mama" Jehmimi' },
@@ -3445,7 +3445,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Sarah Ripley', factions: ['Burger Shot', 'Police'], displayName: 0 },
     ],
     NikkisARiot: [
-        { name: '[Deputy] Jenny Hall', factions: ['Police'], nicknames: [reg(/\bje\S{1,3}y/)], displayName: 1 },
+        { name: '[Deputy] Jenny Hall', nicknames: [reg(/\bje\S{1,3}y/)], displayName: 1 },
     ],
     ninjajessica: [
         { name: 'Ember Quinn', displayName: 0 },
@@ -4210,7 +4210,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Deputy] Jimmy Gordon' },
     ],
     shaiesty: [
-        { name: 'Aries King', factions: ['Casino', 'Police'], displayName: 0 },
+        { name: 'Aries King', factions: ['Casino'], displayName: 0 },
     ],
     Sharaadrick: [
         { name: '[Deputy] Marcel King', factions: ['Police'], displayName: 1, assumeServer: 'whitelist' },
@@ -4837,7 +4837,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Jenn Bordeaux', nicknames: ['Frenchie', 'French'] },
     ],
     TheGeneralSmokey: [
-        { name: 'Tom Crann Darach', factions: ['Collective', 'Gruppe6'], displayName: 0 },
+        { name: 'Tom Crann Darach', factions: ['Gruppe6'], displayName: 0 },
     ],
     TheGoldenDunsparce: [
         { name: 'Phueng Madee', nicknames: ['Bee'] },
@@ -5040,7 +5040,7 @@ export const npCharacters: NpCharacters = {
     ],
     uhSnow: [
         { name: '[Trooper] Jackie Snow', factions: ['Police'] },
-        { name: 'Mikey Mersion', factions: ['Collective', 'Pawn Addicts'], displayName: 0 },
+        { name: 'Mikey Mersion', factions: ['Pawn Addicts'], displayName: 0 },
     ],
     Umadbrahlive: [
         { name: 'Sergio Lopez', factions: ['Marabunta'] },
