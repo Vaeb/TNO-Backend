@@ -1295,6 +1295,9 @@ export const npCharacters: NpCharacters = {
         { name: '[Dr.] Kai King', factions: ['Medical'], displayName: 2 },
         { name: 'Maxy Mersion', factions: ['Mersions'], displayName: 0 },
     ],
+    dimoak: [
+        { name: 'Beverly Brekker', factions: ['BPM'], displayName: 0 },
+    ],
     DisbeArex: [
         { name: 'Oki Doki', factions: ['Brick Bois', 'Burger Shot'], displayName: 0 },
     ],
