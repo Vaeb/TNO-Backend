@@ -3468,7 +3468,7 @@ export const npCharacters: NpCharacters = {
     ],
     Nmplol: [
         { name: 'Buddy Black' },
-        { name: 'Jason Polam', factions: ['Casino', '6 Gang', 'Sinner Pawn', 'DoC', 'Gruppe6'], displayName: 0 },
+        { name: 'Jason Polam', factions: ['Casino', 'Sinner Pawn', 'DoC', 'Gruppe6'], displayName: 0 },
     ],
     nnsLUL: [
         { name: '[Development] nns', factions: ['Development'], assumeChar: true },
@@ -3648,6 +3648,9 @@ export const npCharacters: NpCharacters = {
     ],
     Osakanoodles: [
         { name: '[Officer] Antoine Sigel' },
+    ],
+    ottoman673: [
+        { name: 'Ian Sawyer', factions: ['Sinner Pawn'], displayName: 0 },
     ],
     OwenSeven: [
         { name: '[Deputy] Owen Svensen' },
