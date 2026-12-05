@@ -203,6 +203,9 @@ export const npCharacters: NpCharacters = {
         { name: '[Officer] Blaine Miller', nicknames: ['Cow Killer'] },
         { name: 'Unity', nicknames: ['Cat'] },
     ],
+    aJimmy: [
+        { name: 'Jessie Benet', factions: ['Old Country'], displayName: 0 },
+    ],
     AJumpin: [
         { name: 'Aziz Shaw' },
     ],
@@ -1924,7 +1927,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Nico Kanto', factions: ['HOA'] },
     ],
     hiicks_: [
-        { name: 'Murray Falconer', factions: ['DoJ'], displayName: 0 },
+        { name: 'Murray Falconer', displayName: 0 },
     ],
     himadi: [
         { name: 'Madi Badi', displayName: 0 },
@@ -2092,6 +2095,7 @@ export const npCharacters: NpCharacters = {
     ],
     irish_gt: [
         { name: 'Sean McQuillen', factions: ['Pawn Addicts'], displayName: 0 },
+        { name: 'Theodore Crilly', factions: ['Police'], displayName: 0 },
     ],
     IrishGT: [
         { name: 'Sean McQuillen', factions: ['Hounds', 'Faceless'], nicknames: ['Irish'], displayName: 0 },
@@ -3308,7 +3312,7 @@ export const npCharacters: NpCharacters = {
     ],
     ms_star: [
         { name: 'Cora Star', factions: ['Collective', 'Pawn Addicts'], displayName: 0 },
-        { name: '[Deputy] Skye Faye', factions: ['DoJ'], wlBias: -1 },
+        { name: '[Deputy] Skye Faye', wlBias: -1 },
         { name: 'Rosalie Pierce', displayName: 0 },
     ],
     MsTeamKK: [
@@ -3452,7 +3456,7 @@ export const npCharacters: NpCharacters = {
     ],
     ninjajessica: [
         { name: 'Ember Quinn', displayName: 0 },
-        { name: 'Ember Bell', factions: ['Clowns', 'DoJ'], displayName: 0 },
+        { name: 'Ember Bell', factions: ['Clowns'], displayName: 0 },
     ],
     nismodoma: [
         { name: 'Tony Leung', nicknames: [], displayName: 1 },
