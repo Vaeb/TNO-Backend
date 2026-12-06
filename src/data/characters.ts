@@ -674,8 +674,11 @@ export const npCharacters: NpCharacters = {
     bobbyraygray: [
         { name: 'Bobby Gray', displayName: 0 },
     ],
-    Bodoc_: [
+    bodoc: [
         { name: 'Marley', factions: ['Burger Shot', 'Clowns'], displayName: 0 },
+    ],
+    Bodoc_: [
+        { name: 'Marley', displayName: 0 },
     ],
     Bomaah: [
         { name: 'Viper Rodriguez', assume: 'assumeOther' },
@@ -3456,7 +3459,7 @@ export const npCharacters: NpCharacters = {
     ],
     ninjajessica: [
         { name: 'Ember Quinn', displayName: 0 },
-        { name: 'Ember Bell', factions: ['Clowns'], displayName: 0 },
+        { name: 'Ember Bell', factions: ['Police', 'Clowns'], displayName: 0 },
     ],
     nismodoma: [
         { name: 'Tony Leung', nicknames: [], displayName: 1 },
@@ -3589,7 +3592,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Officer] Zacood Skengerson', displayName: 1, assumeServer: 'public' },
     ],
     offlinezeus: [
-        { name: 'Ernesto Mata', factions: ['BNE', 'Brick House'], displayName: 0 },
+        { name: 'Ernesto Mata', displayName: 0 },
     ],
     OG_Tyger: [
         { name: '[Officer] Peter Frost' },
@@ -5454,6 +5457,9 @@ export const npCharacters: NpCharacters = {
     ],
     ZeusLair: [
         { name: 'Teller West', factions: ['Old Country', 'HK Pawn'], displayName: 0 },
+    ],
+    zeuss: [
+        { name: 'Ernesto Mata', factions: ['BNE', 'Brick House'], displayName: 0 },
     ],
     zhifven: [
         { name: 'Kai Pond', displayName: 0 },
