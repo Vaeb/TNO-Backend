@@ -1433,6 +1433,7 @@ export const npCharacters: NpCharacters = {
     ],
     edenitoo: [
         { name: 'Denji Kaito', factions: ['Polish'], displayName: 0 },
+        { name: 'Thomas Murphy', factions: ['Police'], displayName: 0 },
     ],
     edisonparklive: [
         { name: 'Michael Hawkins', displayName: 0 },
@@ -1912,6 +1913,9 @@ export const npCharacters: NpCharacters = {
         { name: '[EMS] Hedi Saurus', factions: ['Medical'], assume: 'assumeNpNoOther', assumeServer: 'whitelist' },
         { name: '[Deputy] Ramona Celeste', factions: ['Police'], displayName: 1, assumeServer: 'whitelist' },
     ],
+    hellknight86: [
+        { name: 'Alexander Luchs', factions: ['Police'], displayName: 0 },
+    ],
     heyimzed: [
         { name: 'Edbert Ropeburn', factions: ['ADMC', 'Faceless'] },
         { name: 'Jason Krieger', factions: ['Sinner Pawn'], displayName: 0 },
@@ -2075,6 +2079,9 @@ export const npCharacters: NpCharacters = {
     ImFluffinJiggly: [
         { name: '[Deputy] ? Wilkons', assumeServer: 'public' },
     ],
+    imjpv_: [
+        { name: 'Monaco Moore', factions: ['Casino', 'Police'], displayName: 0 },
+    ],
     indoorscream: [
         { name: 'Morag Goul', displayName: 0 },
     ],
@@ -2112,6 +2119,9 @@ export const npCharacters: NpCharacters = {
     ],
     itmeJP: [
         { name: 'Wilbur Higgins' },
+    ],
+    itsbaldlion: [
+        { name: 'Theo Jackson', factions: ['6 Gang'], displayName: 0 },
     ],
     ItsCaitlinCarol: [
         { name: 'Kate Barlow', factions: ['DoJ', 'Order'], displayName: 0 },
@@ -2504,6 +2514,10 @@ export const npCharacters: NpCharacters = {
     KateC: [
         { name: 'Kit Archer', factions: ['DoJ'], nicknames: [], displayName: 1 },
         { name: 'Daisy Moss', factions: ['Police'], displayName: 0 },
+    ],
+    katecirrus: [
+        { name: 'Phoebe Violet', factions: ['6 Gang'], displayName: 0 },
+        { name: 'Nell Slater', factions: ['Police'], displayName: 0 },
     ],
     KatFires: [
         { name: 'Novah Walker', factions: ['Sinner Pawn', 'Chang Gang'] },
@@ -2926,6 +2940,7 @@ export const npCharacters: NpCharacters = {
     Lt_Raven: [
         { name: '[Deputy] Vladimir Raven', highCommand: true },
         { name: 'Hellfire Holden', factions: ['Lost MC'], nicknames: ['biker', reg(/hell\W*fire/)] },
+        { name: 'Wesson Lockheed', factions: ['Police'], displayName: 0 },
     ],
     LtSerge: [
         { name: '[Judge] Serge Cross', displayName: 2 },
@@ -3290,6 +3305,7 @@ export const npCharacters: NpCharacters = {
     ],
     MrCreatifee: [
         { name: 'Józef Adamczyk', factions: ['Polish'], displayName: 0 },
+        { name: 'Gregory Montanha', factions: ['Police'], displayName: 0 },
     ],
     MrFestX: [
         { name: 'Dow Jones' },
@@ -3475,7 +3491,7 @@ export const npCharacters: NpCharacters = {
     ],
     Nmplol: [
         { name: 'Buddy Black' },
-        { name: 'Jason Polam', factions: ['Casino', 'Sinner Pawn', 'DoC', 'Gruppe6'], displayName: 0 },
+        { name: 'Jason Polam', factions: ['6 Gang', 'Casino', 'Sinner Pawn', 'DoC', 'Gruppe6'], displayName: 0 },
     ],
     nnsLUL: [
         { name: '[Development] nns', factions: ['Development'], assumeChar: true },
@@ -5063,8 +5079,11 @@ export const npCharacters: NpCharacters = {
     unicornfrapp: [
         { name: 'Eloise Burton', displayName: 0 },
     ],
+    unmutedrp: [
+        { name: 'Johnny Paps', factions: ['6 Gang'], displayName: 0 },
+    ],
     unmutedshow: [
-        { name: 'Johnny Paps', factions: ['Manor'], nicknames: ['Shadow Member'], displayName: 1 },
+        { name: 'Johnny Paps', factions: ['6 Gang', 'Manor'], nicknames: ['Shadow Member'], displayName: 1 },
     ],
     Vader: [
         { name: 'Eugene Zuckerberg', factions: ['Chang Gang'], nicknames: ['Old Man'] },
