@@ -1025,7 +1025,7 @@ export const npCharacters: NpCharacters = {
     ],
     claytonerp: [
         { name: 'Jebediah Jenkins', factions: ['Police'], displayName: 0 },
-        { name: 'Clayton Jenkins', factions: ['Casino', '6 Gang', 'Gruppe6'], displayName: 0 },
+        { name: 'Clayton Jenkins', factions: ['Casino', '6 Gang'], displayName: 0 },
     ],
     cleaneu: [
         { name: 'Michael Robinson', displayName: 0 },
@@ -1064,6 +1064,9 @@ export const npCharacters: NpCharacters = {
     Coolio: [
         { name: 'Dequarius "Big D" Johnson', factions: ['Chang Gang'] },
         { name: '[Deputy] Adam Hopping' },
+    ],
+    coolman2315: [
+        { name: 'Akira Fontaine', factions: ['Police'], displayName: 0 },
     ],
     cosmic_chimp: [
         { name: 'John Gray', factions: ['Manor'], nicknames: ['John'], displayName: 1 },
@@ -2301,6 +2304,9 @@ export const npCharacters: NpCharacters = {
     JerseysGhost: [
         { name: 'Antonio \'KOLD\' Valentino', nicknames: [], displayName: 1 },
     ],
+    jesameep: [
+        { name: 'Gemma Reign', factions: ['Police'], displayName: 0 },
+    ],
     jess_tation: [
         { name: 'CJ Parker' },
     ],
@@ -2636,7 +2642,7 @@ export const npCharacters: NpCharacters = {
     Kiwo: [
         { name: '[Deputy] Lauren Forcer', assumeServer: 'whitelist' },
         { name: '[Officer] Maisy Graves', assumeServer: 'public' },
-        { name: 'Mia Mersion', factions: ['Pawn Addicts'] },
+        { name: 'Mia Mersion', factions: ['Gruppe6', 'Pawn Addicts'] },
         { name: 'Trish Baggs', displayName: 1 },
         { name: 'Nah Vee', displayName: 0 },
         { name: 'Evita "Mother" Nimm' },
@@ -3491,7 +3497,7 @@ export const npCharacters: NpCharacters = {
     ],
     Nmplol: [
         { name: 'Buddy Black' },
-        { name: 'Jason Polam', factions: ['6 Gang', 'Casino', 'Sinner Pawn', 'DoC', 'Gruppe6'], displayName: 0 },
+        { name: 'Jason Polam', factions: ['6 Gang', 'Casino', 'Sinner Pawn', 'DoC'], displayName: 0 },
     ],
     nnsLUL: [
         { name: '[Development] nns', factions: ['Development'], assumeChar: true },
