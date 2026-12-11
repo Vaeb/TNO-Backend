@@ -2522,7 +2522,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Daisy Moss', factions: ['Police'], displayName: 0 },
     ],
     katecirrus: [
-        { name: 'Phoebe Violet', factions: ['6 Gang'], displayName: 0 },
+        { name: 'Phoebe Violet', displayName: 0 },
         { name: 'Nell Slater', factions: ['Police'], displayName: 0 },
     ],
     KatFires: [
