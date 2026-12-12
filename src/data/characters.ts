@@ -1094,6 +1094,9 @@ export const npCharacters: NpCharacters = {
     crayator: [
         { name: 'Craig Burn', factions: ['Sinner Pawn'], displayName: 0 },
     ],
+    crayjayxd: [
+        { name: 'Layla "Cray" Dragonav', factions: ['6 Gang'], displayName: 0 },
+    ],
     CrayonPonyfish: [
         { name: '[Officer] Wynona Fontaine', displayName: 2 },
         { name: 'Sadie Thistle' },
@@ -1462,6 +1465,9 @@ export const npCharacters: NpCharacters = {
     eizowsky: [
         { name: 'Logan Adamczyk', factions: ['Polish'], displayName: 0 },
     ],
+    elfiealliiee: [
+        { name: 'Autumn Perry', factions: ['6 Gang'], displayName: 0 },
+    ],
     EliotJuun: [
         { name: '[Officer] Douglas Fir', displayName: 1 },
     ],
@@ -1485,6 +1491,9 @@ export const npCharacters: NpCharacters = {
     ],
     enevun: [
         { name: 'Maximillian Angel', factions: ['Casino'], displayName: 0 },
+    ],
+    equinax_: [
+        { name: 'Joy Blossom', factions: ['6 Gang'], displayName: 0 },
     ],
     erickeK: [
         { name: 'Frederick Dutton', factions: ['Lost MC'], displayName: 1 },
