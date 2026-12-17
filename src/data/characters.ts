@@ -204,7 +204,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Unity', nicknames: ['Cat'] },
     ],
     aJimmy: [
-        { name: 'Jessie Benet', factions: ['Old Country'], displayName: 0 },
+        { name: 'Jessie Benet', factions: ['HK Pawn', 'Obsidian', 'Old Country'], displayName: 0 },
     ],
     AJumpin: [
         { name: 'Aziz Shaw' },
@@ -226,6 +226,9 @@ export const npCharacters: NpCharacters = {
     Alex_3MM: [
         { name: 'Leo Sparks', displayName: 0 },
         { name: 'Alfie Bates', factions: ['Sinner Pawn'], displayName: 0 },
+    ],
+    alexG2G: [
+        { name: 'King Corset', factions: ['DoC'], displayName: 0 },
     ],
     alexhasg2g: [
         { name: 'Liz Anya', displayName: 0 },
@@ -380,7 +383,7 @@ export const npCharacters: NpCharacters = {
         { name: 'James Arsenal', displayName: 0 },
     ],
     ArtByBaha: [
-        { name: 'Cuddles Fish', factions: ['Pawn Addicts'], nicknames: [], displayName: 1 },
+        { name: 'Cuddles Fish', factions: ['6 Gang', 'Pawn Addicts'], nicknames: [], displayName: 1 },
     ],
     AscensionLive: [
         { name: 'James Malding', displayName: 0 },
@@ -430,7 +433,7 @@ export const npCharacters: NpCharacters = {
     ],
     Austin_Bean: [
         { name: '[Deputy] ? Bean', displayName: 2, assumeServer: 'public' },
-        { name: "Cillian O'Shea", factions: ['Pawn Addicts'], displayName: 0 },
+        { name: "Cillian O'Shea", factions: ['Lotus', 'Pawn Addicts'], displayName: 0 },
         { name: 'Austin Bean', factions: ['Police'], displayName: 0 },
     ],
     AustinCreed: [
@@ -442,7 +445,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Ranger] May Maple', assumeServer: 'public' },
     ],
     Auxidental: [
-        { name: 'Trey Romano' },
+        { name: 'Trey Romano', factions: ['Obsidian'] },
     ],
     AvaGG: [
         { name: 'Karen Dahmer', factions: ['Chang Gang'], affiliate: true, nicknames: ['Kawen'] },
@@ -470,7 +473,7 @@ export const npCharacters: NpCharacters = {
     b_hoopla: [
         { name: '[Deputy] Bryan Davids', displayName: 2 },
         { name: 'Ramello Porter', factions: ['Police'], displayName: 0 },
-        { name: 'Kenneth "Primo" McGriff', factions: ['BNE'], displayName: 0 },
+        { name: 'Kenneth "Primo" McGriff', factions: ['Brick House', 'BNE'], displayName: 0 },
     ],
     b0wditch: [
         { name: 'Gene Auber', nicknames: [], displayName: 1 },
@@ -528,7 +531,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Cohen Ryker', displayName: 0 },
     ],
     barky: [
-        { name: 'Shang Liu', factions: ['Sinner Pawn'], displayName: 0 },
+        { name: 'Shang Liu', factions: ['Obsidian', 'Sinner Pawn'], displayName: 0 },
     ],
     barryscottlive: [
         { name: 'Barry Scott' },
@@ -538,7 +541,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Sai Carter', factions: ['Lost MC'], displayName: 0 },
     ],
     bazza: [
-        { name: 'Heath Russell', factions: ['Sinner Pawn'], displayName: 0 },
+        { name: 'Heath Russell', factions: ['Obsidian', 'Sinner Pawn'], displayName: 0 },
     ],
     BazzaGazza: [
         { name: 'Barry Benson', factions: ['ADMC'], displayName: 0 },
@@ -598,7 +601,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Louis Blanc', nicknames: [], displayName: 1 },
     ],
     bigbam: [
-        { name: 'FlyRone Smith', factions: ['Clowns', 'DoC'], displayName: 0 },
+        { name: 'FlyRone Smith', factions: ['Clowns'], displayName: 0 },
     ],
     bigbussynik: [
         { name: 'Armani Macaroni' },
@@ -678,7 +681,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Marley', factions: ['Burger Shot', 'Clowns'], displayName: 0 },
     ],
     Bodoc_: [
-        { name: 'Marley', displayName: 0 },
+        { name: 'Marley', factions: ['Burger Shot', 'Clowns'], displayName: 0 },
     ],
     Bomaah: [
         { name: 'Viper Rodriguez', assume: 'assumeOther' },
@@ -769,7 +772,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Deputy] Kevin Kona' },
     ],
     bunbelievable: [
-        { name: 'Irish McIrish', factions: ['Sinner Pawn'], displayName: 0 },
+        { name: 'Irish McIrish', factions: ['Obsidian', 'Sinner Pawn'], displayName: 0 },
     ],
     bunbunss_: [
         { name: 'Britney Sears', displayName: 0 },
@@ -861,7 +864,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Naomi Scott', factions: ['Burger Shot'], displayName: 0 },
     ],
     Carmen: [
-        { name: 'Carmella Corset', factions: ['Casino'] },
+        { name: 'Carmella Corset', factions: ['Obsidian', 'Casino'] },
     ],
     Carter: [
         { name: 'Spencer Smith', nicknames: ['Mormon'] },
@@ -893,6 +896,9 @@ export const npCharacters: NpCharacters = {
         { name: 'Ninacska Mihkala', nicknames: ['Nina'], displayName: 3 },
         { name: 'Kaelyn "Kae" East', factions: ['SSB'] },
         { name: 'Jane Winters', factions: ['Pawn Addicts'], displayName: 0 },
+    ],
+    catia: [
+        { name: 'Catherine Windsor', factions: ['Obsidian'], displayName: 0 },
     ],
     CaussiePreacher: [
         { name: '[EMS] Jack Preacher', factions: ['Medical'] },
@@ -937,7 +943,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Officer] Charlie Cox', assumeServer: 'public' },
     ],
     charlthemisfit: [
-        { name: 'Maeve Gray', factions: ['Polish', 'Pawn Addicts'], displayName: 0 },
+        { name: 'Maeve Gray', factions: ['Pawn Addicts'], displayName: 0 },
     ],
     chaseanddogs: [
         { name: 'Tyler McDaniels', factions: ['DoC'], displayName: 0 },
@@ -947,7 +953,7 @@ export const npCharacters: NpCharacters = {
     ],
     Chatterbox: [
         { name: 'Jagger "Chatterbox" Gerardy' },
-        { name: 'Chatterbox', factions: ['Burger Shot', 'Clowns'], displayName: 0 },
+        { name: 'Chatterbox', factions: ['Clowns'], displayName: 0 },
     ],
     ChavRP: [
         { name: 'Thai Chav', displayName: 2 },
@@ -976,6 +982,9 @@ export const npCharacters: NpCharacters = {
     ],
     Chief: [
         { name: 'Baada Ka', factions: ['GSF'], nicknames: ['Chief'], displayName: 3, assume: 'assumeNpNoOther' },
+    ],
+    chillypanda: [
+        { name: 'Lilly Bogorov', factions: ['Pawn Addicts'], displayName: 0 },
     ],
     Chitman: [
         { name: 'Jax Fury', displayName: 0 },
@@ -1015,6 +1024,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Deputy] Derek Monroe', factions: ['Police'], displayName: 2 },
         { name: 'AK', factions: ['SSB'], assumeServer: 'whitelist' },
         { name: '[Officer] Derek Monroe', factions: ['Police'], assumeServer: 'public' },
+        { name: 'Malik Barnes', factions: ['6 Gang'], displayName: 0 },
     ],
     clapemupgg: [
         { name: 'Zee Davis', nicknames: [], displayName: 1 },
@@ -1070,6 +1080,7 @@ export const npCharacters: NpCharacters = {
     ],
     cosmic_chimp: [
         { name: 'John Gray', factions: ['Manor'], nicknames: ['John'], displayName: 1 },
+        { name: 'Julio Frost', factions: ['Obsidian'], displayName: 0 },
     ],
     Cosmic: [
         { name: '[Officer] Alex Casterman', factions: ['Police'], nicknames: [reg(/as+terman\b/)] },
@@ -1109,7 +1120,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Deputy] Nick Obrien', nicknames: ['557'] },
     ],
     crocc: [
-        { name: 'Vittorio "Vito" DiCenzo', factions: ['Casino', 'HK Pawn', 'Old Country'], nicknames: [], displayName: 1 },
+        { name: 'Vittorio "Vito" DiCenzo', factions: ['Obsidian', 'Casino', 'HK Pawn', 'Old Country'], nicknames: [], displayName: 1 },
     ],
     cronocat: [
         { name: 'Tito Barnabus', factions: ['HK Pawn'], displayName: 0 },
@@ -1151,7 +1162,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Rue Minmi', factions: ['Police'], displayName: 0 },
     ],
     CydRose: [
-        { name: 'Scarlet Young', factions: ['Casino', 'Pawn Addicts'], displayName: 1 },
+        { name: 'Scarlet Young', factions: ['Lotus', 'Casino', 'Pawn Addicts'], displayName: 1 },
         { name: 'Cydney Lune', nicknames: ['Cyd'], displayName: 1 },
         { name: 'Maeve Wolfe', factions: ['Police'], displayName: 0 },
     ],
@@ -1192,7 +1203,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Molly Rollin', displayName: 0, assume: 'assumeNpNoOther' },
     ],
     daisyks: [
-        { name: 'Daisy Ortiz', factions: ['Besties'], nicknames: [], displayName: 1 },
+        { name: 'Daisy Ortiz', factions: ['Pawn Addicts', 'Besties'], nicknames: [], displayName: 1 },
     ],
     dandorac: [
         { name: 'Dan Mclean', factions: ['Saints'], displayName: 0 },
@@ -1210,7 +1221,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Deco Murphy', displayName: 0 },
     ],
     dariqueen: [
-        { name: 'Maddie Trejo', displayName: 0 },
+        { name: 'Maddie Trejo', factions: ['Pawn Addicts'], displayName: 0 },
     ],
     Dark0verseer: [
         { name: '[Development] Dark0', factions: ['Development'], nicknames: ['3D', 'manor'] },
@@ -1292,7 +1303,7 @@ export const npCharacters: NpCharacters = {
         { name: 'JJ Bradley', nicknames: ['Dex'], displayName: 0 },
     ],
     diables: [
-        { name: 'Adam Adamczyk', factions: ['Brick House', 'Polish'], displayName: 0 },
+        { name: 'Adam Adamczyk', factions: ['Brick House'], displayName: 0 },
     ],
     dibitybopty: [
         { name: '[Officer] Gus Gorman' },
@@ -1311,7 +1322,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Beverly Brekker', factions: ['BPM'], displayName: 0 },
     ],
     DisbeArex: [
-        { name: 'Oki Doki', factions: ['Brick Bois', 'Burger Shot'], displayName: 0 },
+        { name: 'Oki Doki', factions: ['Pawn Addicts', 'Brick Bois', 'Burger Shot'], displayName: 0 },
     ],
     DisguisedToast: [
         { name: 'Amon Gus', displayName: 0 },
@@ -1327,6 +1338,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Judge] John Bailey', factions: ['DoC', 'DoJ'] },
         { name: 'Terrance "TJ" Walker', factions: ['ADMC'] },
         { name: 'Preston Landor' },
+        { name: 'Jay Runner', factions: ['Obsidian'], displayName: 0 },
     ],
     Dogbert: [
         { name: '[Deputy] Rocko Colombo', nicknames: [reg(/\bcol.mb./)] },
@@ -1386,6 +1398,9 @@ export const npCharacters: NpCharacters = {
     DummyWack: [
         { name: 'Nathan Peters', nicknames: ['Nate', 'Turtleneck'] },
     ],
+    dumpykdog: [
+        { name: 'Deejay Willows', factions: ['Brick House'], displayName: 0 },
+    ],
     Dunrunnin12: [
         { name: 'Thomas Dwayne', nicknames: ['The Narrator'], displayName: 0 },
         { name: '[Ride Along] Talgar Blootonn', displayName: 1 },
@@ -1418,7 +1433,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Deputy] Winston Walker', assumeServer: 'whitelist' },
         { name: '[Deputy] Wyatt Cole', assumeServer: 'public' },
         { name: 'Dawson Whitehead', factions: ['HOA'], assumeServer: 'public' },
-        { name: 'Zanzibar Omen', factions: ['HK Pawn', 'Old Country'], displayName: 0 },
+        { name: 'Zanzibar Omen', factions: ['Obsidian', 'HK Pawn', 'Old Country'], displayName: 0 },
         { name: 'Joe Rosner', factions: ['Police'], displayName: 0 },
         { name: 'Shawn Malone', factions: ['DoJ'], displayName: 0 },
     ],
@@ -1432,13 +1447,13 @@ export const npCharacters: NpCharacters = {
         { name: 'Bek Irving' },
     ],
     EagleAye: [
-        { name: 'Eve Summers', factions: ['DoJ'] },
+        { name: 'Eve Summers', factions: ['Lotus', 'DoJ'] },
     ],
     eaJParkOfficial: [
         { name: 'Park Parker', nicknames: ['Santa'], displayName: 0, assumeChar: true },
     ],
     edenitoo: [
-        { name: 'Denji Kaito', factions: ['Polish'], displayName: 0 },
+        { name: 'Denji Kaito', displayName: 0 },
         { name: 'Thomas Murphy', factions: ['Police'], displayName: 0 },
     ],
     edisonparklive: [
@@ -1463,7 +1478,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Jaden Christopher' },
     ],
     eizowsky: [
-        { name: 'Logan Adamczyk', factions: ['Polish'], displayName: 0 },
+        { name: 'Logan Adamczyk', displayName: 0 },
     ],
     elfiealliiee: [
         { name: 'Autumn Perry', factions: ['6 Gang'], displayName: 0 },
@@ -1575,7 +1590,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Taran Raid', factions: ['Lost MC'], displayName: 0 },
     ],
     fanfan: [
-        { name: 'Fan "Fanny" Fan', factions: ['6Chambers', 'DoC', 'Pawn Addicts', 'Besties'] },
+        { name: 'Fan "Fanny" Fan', factions: ['6Chambers', 'Pawn Addicts', 'Besties'] },
     ],
     Farmhouse78: [
         { name: 'Jane Farmer' },
@@ -1585,7 +1600,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Fin Win', factions: ['SSB'], displayName: 0 },
     ],
     favorite: [
-        { name: 'Anesidora Nines', factions: ['DoC', 'Gruppe6'], displayName: 0 },
+        { name: 'Anesidora Nines', factions: ['Casino', 'DoC', 'Gruppe6'], displayName: 0 },
     ],
     FeliciaDay: [
         { name: 'Cherryclarie Dinwittie', nicknames: ['CherryClaire'], displayName: 3 },
@@ -1668,7 +1683,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Deputy] Preston Hale' },
     ],
     fragss: [
-        { name: 'Wade Bradford', factions: ['Gruppe6', 'Police'], displayName: 0 },
+        { name: 'Wade Bradford', factions: ['Police'], displayName: 0 },
     ],
     FragZone: [
         { name: 'Derek Bogart', displayName: 0 },
@@ -1686,7 +1701,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Dizzy Bluffins', factions: ['SSB'], displayName: 1 },
     ],
     frododachi: [
-        { name: 'Woody Bumblebear', factions: ['DoC'], displayName: 0 },
+        { name: 'Woody Bumblebear', displayName: 0 },
         { name: 'Frodo Dacci', factions: ['Police'], displayName: 0 },
     ],
     frogbound: [
@@ -1768,8 +1783,8 @@ export const npCharacters: NpCharacters = {
         { name: 'Percy Perkins', displayName: 0 },
     ],
     gingersnap___: [
-        { name: 'Sophie Sanders', factions: ['Collective'], displayName: 0 },
-        { name: 'Quinn Decker', factions: ['HK Pawn', 'Old Country'], displayName: 0 },
+        { name: 'Sophie Sanders', displayName: 0 },
+        { name: 'Quinn Decker', displayName: 0 },
     ],
     Giosooo: [
         { name: 'Gioso King', nicknames: ['Gio'], displayName: 3 },
@@ -1778,7 +1793,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Curtis LeBeaux', factions: ['HK Pawn', 'Old Country'], displayName: 0 },
     ],
     glitterglock19: [
-        { name: 'Hailey Maxwell', factions: ['Gruppe6', 'Police'], displayName: 0 },
+        { name: 'Hailey Maxwell', factions: ['Police'], displayName: 0 },
     ],
     gnaw: [
         { name: 'Maverick Adler', factions: ['Saints'] },
@@ -1819,7 +1834,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Natascha Russel', displayName: 0 },
     ],
     grammthegibbon: [
-        { name: 'Claytone Orwell', factions: ['HK Pawn', 'Old Country', 'Gruppe6'], displayName: 0 },
+        { name: 'Claytone Orwell', factions: ['Obsidian', 'HK Pawn', 'Old Country', 'Gruppe6'], displayName: 0 },
     ],
     grandact: [
         { name: 'Gunner Kane', factions: ['Police'], displayName: 0 },
@@ -1865,7 +1880,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Tomathy Steampipe' },
     ],
     gzx63: [
-        { name: 'Alex Tankian', factions: ['HK Pawn', 'Old Country'], displayName: 0 },
+        { name: 'Alex Tankian', factions: ['Obsidian', 'HK Pawn', 'Old Country'], displayName: 0 },
     ],
     HAchubby: [
         { name: 'Ha Chu', displayName: 0 },
@@ -1892,6 +1907,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Maynard "Idiot" Schmidt', factions: ['6Chambers', 'Pawn Addicts', 'Burger Shot', 'Besties'] },
         { name: 'Alvis Pulley', factions: ['Police'], displayName: 0 },
         { name: 'Mip Mipling', factions: ['Casino'], displayName: 0 },
+        { name: 'Artie Fischel', factions: ['Burger Shot'], displayName: 0 },
     ],
     HARMSwahy: [
         { name: 'Blaine Burke' },
@@ -1930,7 +1946,7 @@ export const npCharacters: NpCharacters = {
     ],
     heyimzed: [
         { name: 'Edbert Ropeburn', factions: ['ADMC', 'Faceless'] },
-        { name: 'Jason Krieger', factions: ['Sinner Pawn'], displayName: 0 },
+        { name: 'Jason Krieger', factions: ['Obsidian', 'Sinner Pawn'], displayName: 0 },
     ],
     // heymuuni: [
     //     { name: 'Muuni Luna', factions: ['Independent'] },
@@ -1998,7 +2014,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Ash Huddy Hudson' },
     ],
     HulzyRP: [
-        { name: 'Joseph "Big Joe" Gambini', factions: ['HK Pawn', 'Old Country'], nicknames: [], displayName: 1 },
+        { name: 'Joseph "Big Joe" Gambini', factions: ['Obsidian', 'HK Pawn', 'Old Country'], nicknames: [], displayName: 1 },
     ],
     Huntag: [
         { name: 'Freddy Fastfingers', factions: ['HOA'], displayName: 0 },
@@ -2071,6 +2087,7 @@ export const npCharacters: NpCharacters = {
     illwac: [
         { name: 'Bob Moss', displayName: 0 },
         { name: 'Robyn Banks', factions: ['Police'], displayName: 0 },
+        { name: 'Maya Culpa', factions: ['DoC'], displayName: 0 },
     ],
     ILYCappiCat: [
         { name: 'SunMoon Lee', displayName: 1 },
@@ -2092,7 +2109,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Deputy] ? Wilkons', assumeServer: 'public' },
     ],
     imjpv_: [
-        { name: 'Monaco Moore', factions: ['Casino', 'Police'], displayName: 0 },
+        { name: 'Monaco Moore', factions: ['Casino'], displayName: 0 },
     ],
     indoorscream: [
         { name: 'Morag Goul', displayName: 0 },
@@ -2116,7 +2133,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Kev In', displayName: 0 },
     ],
     irish_gt: [
-        { name: 'Sean McQuillen', factions: ['Pawn Addicts'], displayName: 0 },
+        { name: 'Sean McQuillen', factions: ['Lotus', 'Pawn Addicts'], displayName: 0 },
         { name: 'Theodore Crilly', factions: ['Police'], displayName: 0 },
     ],
     IrishGT: [
@@ -2136,20 +2153,25 @@ export const npCharacters: NpCharacters = {
         { name: 'Theo Jackson', factions: ['6 Gang'], displayName: 0 },
     ],
     ItsCaitlinCarol: [
-        { name: 'Kate Barlow', factions: ['DoJ', 'Order'], displayName: 0 },
+        { name: 'Kate Barlow', factions: ['Sinner Pawn', 'DoJ', 'Order'], displayName: 0 },
         { name: 'Vanessa Rosewood', displayName: 0 },
     ],
     itscrystaleyes: [
         { name: 'Adelaide Finch', factions: ['DoJ', 'Order'], displayName: 0 },
+        { name: 'Sable Bellamy', factions: ['HK Pawn'], displayName: 0 },
     ],
     itsElleCee: [
-        { name: 'Elle Queenie', factions: ['HK Pawn', 'Old Country'], nicknames: [], displayName: 1 },
+        { name: 'Elle Queenie', factions: ['Obsidian', 'HK Pawn', 'Old Country'], nicknames: [], displayName: 1 },
     ],
     ItsFabelz: [
         { name: 'Isaac Downes', factions: ['Police'], displayName: 0 },
     ],
     itsfragss: [
         { name: 'Maxwell Connorth', nicknames: ['Max'], displayName: 1 },
+    ],
+    itsginger__: [
+        { name: 'Quinn Decker', factions: ['Old Country', 'HK Pawn'], displayName: 0 },
+        { name: 'Sophie Sanders', factions: ['Collective'], displayName: 0 },
     ],
     ItsHighsky: [
         { name: 'Sky Parks', displayName: 0 },
@@ -2198,7 +2220,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Abraham Mohammed' },
     ],
     ittszach: [
-        { name: 'Avago Bepsi', factions: ['DoC'], displayName: 0 },
+        { name: 'Avago Bepsi', displayName: 0 },
         { name: 'Andrew Fischer', factions: ['Casino'], displayName: 0 },
     ],
     IzaEleonora: [
@@ -2296,7 +2318,7 @@ export const npCharacters: NpCharacters = {
         { name: 'David Gilkenly', factions: ['BPM'], displayName: 0 },
     ],
     jennaembers: [
-        { name: 'Jordan Miles', factions: ['HK Pawn'], displayName: 0 },
+        { name: 'Jordan Miles', factions: ['Pawn Addicts'], displayName: 0 },
     ],
     Jennybeartv: [
         { name: '[Deputy] Peach Chee', factions: ['Police'], displayName: 1 },
@@ -2329,7 +2351,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Xavier "Xay" Sin', factions: ['Independent'] },
     ],
     jettt: [
-        { name: 'Ethan Cross', factions: ['Police'], displayName: 0 },
+        { name: 'Ethan Cross', displayName: 0 },
     ],
     Jfourmess: [
         { name: 'Vince Watson', displayName: 0 },
@@ -2426,6 +2448,9 @@ export const npCharacters: NpCharacters = {
         { name: 'Sidwig Crawshank', nicknames: [reg(/\bsidwig/)], displayName: 1, leader: true },
         { name: 'Lenny Large', nicknames: [reg(/\blenny/)], displayName: 0 },
         { name: 'Traevon Williams', nicknames: ['The Barber'], displayName: 3 },
+    ],
+    JugsySiegel: [
+        { name: 'Lyle Lancaster', factions: ['DoC'], displayName: 0 },
     ],
     JukeBoxEM: [
         { name: 'Tony Foster' },
@@ -2531,7 +2556,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Daisy Moss', factions: ['Police'], displayName: 0 },
     ],
     katecirrus: [
-        { name: 'Phoebe Violet', displayName: 0 },
+        { name: 'Phoebe Violet', factions: ['6 Gang'], displayName: 0 },
         { name: 'Nell Slater', factions: ['Police'], displayName: 0 },
     ],
     KatFires: [
@@ -2562,15 +2587,15 @@ export const npCharacters: NpCharacters = {
         { name: 'Lilian "Lily" Mackenzie', factions: ['GSF'] },
     ],
     Kemony: [
-        { name: 'Susie Carmichael', factions: ['Burger Shot', 'Hydra Gang'], displayName: 1, assumeServer: 'whitelist' },
+        { name: 'Susie Carmichael', factions: ['Pawn Addicts', 'Burger Shot', 'Hydra Gang'], displayName: 1, assumeServer: 'whitelist' },
         { name: '[Ride Along] Alice Watson', displayName: 2 },
-        { name: '[Officer] Susie Carmichael', factions: ['Burger Shot'], nicknames: ['Copmichael'], assumeServer: 'public' },
+        { name: '[Officer] Susie Carmichael', factions: ['Pawn Addicts', 'Burger Shot'], nicknames: ['Copmichael'], assumeServer: 'public' },
     ],
     Kennasofly: [
         { name: 'Jupiter Adams', displayName: 0 },
     ],
     KenoN__: [
-        { name: 'Michael Quinn', factions: ['Polish'], displayName: 0 },
+        { name: 'Michael Quinn', displayName: 0 },
     ],
     kerazane: [
         { name: 'Bertha Buttons', factions: ['Police'], displayName: 0 },
@@ -2702,7 +2727,7 @@ export const npCharacters: NpCharacters = {
     ],
     KokoBananaMan: [
         { name: 'Tex Graves' },
-        { name: 'John Carver', factions: ['Pawn Addicts'], displayName: 0 },
+        { name: 'John Carver', factions: ['Lotus', 'Pawn Addicts'], displayName: 0 },
     ],
     Kongfue: [
         { name: 'Karl "KJ" Johnny Black' },
@@ -2749,9 +2774,9 @@ export const npCharacters: NpCharacters = {
         { name: "Baby O'Conner", displayName: 0 },
     ],
     Kyle: [
-        { name: 'Kyle Pred', assumeServer: 'whitelist' },
+        { name: 'Kyle Pred', factions: ['6 Gang'], assumeServer: 'whitelist' },
         { name: '[Officer] James Hanna' },
-        { name: '[Officer] Kyle Pred', assumeServer: 'public' },
+        { name: '[Officer] Kyle Pred', factions: ['6 Gang'], assumeServer: 'public' },
         { name: 'Dominic Toretti', displayName: 0 },
         { name: 'Jaguar Toretti', displayName: 0 },
         { name: 'Alabaster Slim', factions: ['Slim'], nicknames: ['Pimp'], displayName: 2 },
@@ -2841,9 +2866,12 @@ export const npCharacters: NpCharacters = {
     Leg0s: [
         { name: 'Clarke Bishop' },
     ],
+    lemon7__: [
+        { name: 'Rodney Lavernius-Dean', factions: ['6 Gang'], displayName: 0 },
+    ],
     leonarwho: [
         { name: 'Jack Bilby', factions: ['Police'], displayName: 0 },
-        { name: 'Kelly Dean', factions: ['Pawn Addicts'], displayName: 0 },
+        { name: 'Kelly Dean', factions: ['Lotus', 'Pawn Addicts'], displayName: 0 },
     ],
     LetterJaye: [
         { name: 'Posy Florian', factions: ['Sinner Pawn'], nicknames: ['P O S Y'] },
@@ -2863,6 +2891,9 @@ export const npCharacters: NpCharacters = {
     ],
     LillyTenshine: [
         { name: '[Officer] Lilly Wills', factions: ['Besties'], displayName: 2 },
+    ],
+    LilTranq: [
+        { name: 'Symere Vertier', factions: ['Pawn Addicts'], displayName: 0 },
     ],
     lilypichu: [
         { name: 'Tulip Peach' },
@@ -3066,7 +3097,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Tito Conchas', factions: ['Vagos'] },
     ],
     manax: [
-        { name: 'Michael "Mike" Manx', factions: ['6Chambers', 'Besties'] },
+        { name: 'Michael "Mike" Manx', factions: ['Pawn Addicts', '6Chambers', 'Besties'] },
     ],
     ManteegoTV: [
         { name: 'Dougie Mane', displayName: 0 },
@@ -3151,7 +3182,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Dispatch] Jessica Easton' },
     ],
     melodymaeee: [
-        { name: 'Nikova Mori', factions: ['Casino', 'Sinner Pawn'], displayName: 0 },
+        { name: 'Nikova Mori', factions: ['Pawn Addicts', 'Lotus', 'Casino', 'Sinner Pawn'], displayName: 0 },
     ],
     MeMayoi: [
         { name: 'Yoi Tsukita', assume: 'assumeOther' },
@@ -3172,7 +3203,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Deputy] Clarence Williams', displayName: 1 },
     ],
     mfWarlock: [
-        { name: 'Skipper Jones', factions: ['6Chambers', 'Pawn Addicts'], nicknames: [], displayName: 1 },
+        { name: 'Skipper Jones', factions: ['NEST', '6Chambers', 'Pawn Addicts'], nicknames: [], displayName: 1 },
     ],
     mg4r: [
         { name: 'Ricardo Venezia', factions: ['Police'], displayName: 0 },
@@ -3219,7 +3250,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Jessica Hilton', factions: ['Medical'] },
     ],
     mil0__o: [
-        { name: 'Niko Adamczyk', factions: ['Polish'], displayName: 0 },
+        { name: 'Niko Adamczyk', displayName: 0 },
     ],
     Milsera: [
         { name: 'Mono Block' },
@@ -3265,6 +3296,9 @@ export const npCharacters: NpCharacters = {
     ],
     MIQQA: [
         { name: '[EMS] Janus Lee', factions: ['Medical'] },
+    ],
+    misaratae: [
+        { name: 'Taelyn Thủy Lê', factions: ['Pawn Addicts'], displayName: 0 },
     ],
     MissBombastic: [
         { name: '[Deputy] Ruby York', factions: ['Police'] },
@@ -3319,7 +3353,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Rudolph ?' },
     ],
     MrCreatifee: [
-        { name: 'Józef Adamczyk', factions: ['Polish'], displayName: 0 },
+        { name: 'Józef Adamczyk', displayName: 0 },
         { name: 'Gregory Montanha', factions: ['Police'], displayName: 0 },
     ],
     MrFestX: [
@@ -3406,7 +3440,7 @@ export const npCharacters: NpCharacters = {
     nathankb_: [
         { name: '[Chief Judge] Alan Crane', factions: ['Police'], displayName: 2 },
         { name: '[Deputy] Wesley Arnold', displayName: 2 },
-        { name: 'Jov Diavol', displayName: 0 },
+        { name: 'Jov Diavol', factions: ['Pawn Addicts'], displayName: 0 },
     ],
     Natsumiii: [
         { name: 'Natalie Sumi' },
@@ -3418,7 +3452,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Clarence Carter' },
     ],
     nayaax: [
-        { name: 'Maya Mayewska', factions: ['Polish'], displayName: 0 },
+        { name: 'Maya Mayewska', displayName: 0 },
     ],
     NebelNiek: [
         { name: 'Konrad Kraut Dogenschmirz' },
@@ -3474,7 +3508,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Steve "Stiv" Adamescu', assumeServer: 'public' },
     ],
     nieuczesana: [
-        { name: 'Klara Adamczyk', factions: ['Polish', 'Gruppe6'], displayName: 0 },
+        { name: 'Klara Adamczyk', factions: ['Gruppe6'], displayName: 0 },
     ],
     Nikez: [
         { name: '[Development] Nikez', factions: ['Development'] },
@@ -3496,7 +3530,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Tony Leung', nicknames: [], displayName: 1 },
     ],
     nitemare_boba: [
-        { name: 'Marilyn Brewer/4.0', factions: ['Gruppe6', 'DoC'], displayName: 0 },
+        { name: 'Marilyn Brewer/4.0', factions: ['Gruppe6'], displayName: 0 },
     ],
     nixety: [
         { name: 'John Kingsman', factions: ['Police'], displayName: 0 },
@@ -3506,7 +3540,7 @@ export const npCharacters: NpCharacters = {
     ],
     Nmplol: [
         { name: 'Buddy Black' },
-        { name: 'Jason Polam', factions: ['6 Gang', 'Casino', 'Sinner Pawn', 'DoC'], displayName: 0 },
+        { name: 'Jason Polam', factions: ['6 Gang', 'Casino', 'Sinner Pawn'], displayName: 0 },
     ],
     nnsLUL: [
         { name: '[Development] nns', factions: ['Development'], assumeChar: true },
@@ -3559,10 +3593,10 @@ export const npCharacters: NpCharacters = {
     ],
     novasobored: [
         { name: 'Dixie Renne', displayName: 0 },
-        { name: 'Dixie Renee', factions: ['Casino', 'DoC', 'Gruppe6'], displayName: 0 },
+        { name: 'Dixie Renee', factions: ['Casino', 'Gruppe6'], displayName: 0 },
     ],
     novazfov: [
-        { name: 'Zeek "Apple" Kacem', factions: ['Brick Bois', 'Brick House'], nicknames: [], displayName: 1 },
+        { name: 'Zeek "Apple" Kacem', factions: ['Brick House'], nicknames: [], displayName: 1 },
     ],
     NovellusDea: [
         { name: 'Jacyn Todd', factions: ['Casino', 'Sinner Pawn'], nicknames: [], displayName: 1 },
@@ -3741,7 +3775,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Deputy] Jerry Perkins' },
         { name: 'Stanley Wilkinson', factions: ['HOA'], nicknames: ['Stan', 'White Devil'] },
         { name: 'Dustin "Dark Shadow" Manson' },
-        { name: 'Kenneth "Ken-sama" Foreman', factions: ['Brick Bois', 'Burger Shot'] },
+        { name: 'Kenneth "Ken-sama" Foreman', factions: ['Brick House', 'Brick Bois', 'Burger Shot'] },
     ],
     PENTA: [
         { name: '[Deputy] Randy Wrangler', nicknames: [reg(/\bwrang/), 'Court', 'CPD'], assume: 'assumeOther' },
@@ -3795,7 +3829,7 @@ export const npCharacters: NpCharacters = {
     ],
     Plashir: [
         { name: 'Thom Yung', displayName: 0 },
-        { name: 'Eizen Zhang', factions: ['HK Pawn', 'Old Country'], displayName: 0 },
+        { name: 'Eizen Zhang', factions: ['Obsidian', 'HK Pawn', 'Old Country'], displayName: 0 },
     ],
     PlasticLittle: [
         { name: 'Parson "Frosty" Brown', factions: ['Lost MC'] },
@@ -3838,6 +3872,9 @@ export const npCharacters: NpCharacters = {
         { name: '[Deputy] Otis Tucker' },
         { name: '[Officer] Chet Manley', displayName: 1, assume: 'assumeOther' },
         { name: '[Officer] Bodean Tucker', nicknames: ['Bo'] },
+    ],
+    potatojesuss: [
+        { name: 'Kenny Cushman', factions: ['Obsidian'], displayName: 0 },
     ],
     PotterTV: [
         { name: 'Ali Ababwa', displayName: 0 },
@@ -3965,7 +4002,7 @@ export const npCharacters: NpCharacters = {
         },
         { name: '[Officer] Raycardo Flick', displayName: 1, assumeServer: 'whitelist' },
         { name: '[Officer] Raycardo Flick', displayName: 1, assumeServer: 'public' },
-        { name: 'Raymond Romanov', displayName: 0 },
+        { name: 'Raymond Romanov', factions: ['Pawn Addicts'], displayName: 0 },
     ],
     Ray308win: [
         { name: '[Officer] Craig Barrett' },
@@ -4054,7 +4091,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Saleem Shakib' },
     ],
     Rissabear: [
-        { name: 'Rissa Berry', factions: ['Collective', 'Besties'] },
+        { name: 'Rissa Berry', factions: ['Sinner Pawn', 'Collective', 'Besties'] },
     ],
     RiZRP: [
         { name: 'Nikita Reznikov' },
@@ -4085,6 +4122,9 @@ export const npCharacters: NpCharacters = {
     Rose: [
         { name: '[Deputy] Perrie Lane' },
         { name: '[Deputy] Maggie Dean' },
+    ],
+    RossThehSauce: [
+        { name: 'Murrietta Arlington', factions: ['Pawn Addicts', 'Sinner Pawn'], displayName: 0 },
     ],
     Roxmiral: [
         { name: 'Sherry Paie', displayName: 1, assumeServer: 'whitelist' },
@@ -4197,7 +4237,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Arush "Speedy" Patel Santana', factions: ['Brick Bois', 'Brick House'], nicknames: [], displayName: 1 },
     ],
     SayeedBlack: [
-        { name: 'Arush Patel "Speedy" Santana', nicknames: ['El Jefe'] },
+        { name: 'Arush Patel "Speedy" Santana', factions: ['Brick Bois', 'Brick House'], nicknames: ['El Jefe'] },
         { name: '[Deputy] Sayeed White', nicknames: ['Mr. White'], displayName: 2 },
     ],
     scenri: [
@@ -4221,6 +4261,9 @@ export const npCharacters: NpCharacters = {
     Selvek: [
         { name: '[Officer] Jeffrey Price', displayName: 1 },
         { name: '[Officer] Jack Sawyer' },
+    ],
+    senorq: [
+        { name: 'Carlos Santos', factions: ['Pawn Addicts'], displayName: 0 },
     ],
     SerialKillerRP: [
         { name: 'Ezio Kafereska' },
@@ -4366,6 +4409,9 @@ export const npCharacters: NpCharacters = {
     Simplyje2ns: [
         { name: 'Jean Steele', displayName: 0 },
     ],
+    simplynumi: [
+        { name: 'Sofia Torres', factions: ['Brick House'], displayName: 0 },
+    ],
     SINCLVIR: [
         { name: 'Saint Clair', factions: ['Saints'], displayName: 0 },
     ],
@@ -4395,7 +4441,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Von Westbrook', factions: ['SSB'], nicknames: ['Vonn'], displayName: 0 },
     ],
     skimaskdaniel: [
-        { name: 'Sheamus McCarthy', factions: ['Pawn Addicts'], displayName: 0 },
+        { name: 'Sheamus McCarthy', factions: ['Lotus', 'Pawn Addicts'], displayName: 0 },
         { name: 'James Graves', displayName: 0 },
     ],
     SkipGently: [
@@ -4469,7 +4515,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Soap ?' },
     ],
     sock22: [
-        { name: '[Deputy] Richard Dark' },
+        { name: '[Deputy] Richard Dark', factions: ['DoJ'] },
         { name: 'Napolean Dankleaf', nicknames: ['Napoleon'], displayName: 0 },
     ],
     SodaKite: [
@@ -4524,7 +4570,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Ariella Avery', factions: ['Casino', 'Police', 'Pawn Addicts'], displayName: 0 },
     ],
     SpiderPigEthan: [
-        { name: 'Marvin Chunder', factions: ['HOA'], nicknames: ['Hades'], displayName: 3 },
+        { name: 'Marvin Chunder', factions: ['Degens', 'Burger Shot', 'HOA'], nicknames: ['Hades'], displayName: 3 },
     ],
     SpitfireQG: [
         { name: 'Billy Walker', displayName: 0 },
@@ -4536,7 +4582,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Garry Smod', factions: ['Police'], displayName: 0, assume: 'assumeOther' },
     ],
     srokaaa_: [
-        { name: 'Ada Adamczyk', factions: ['Polish'], displayName: 0 },
+        { name: 'Ada Adamczyk', displayName: 0 },
     ],
     Ssaab: [
         { name: 'Alfonso "Saab" Sebastian', nicknames: ['Al'], displayName: 2 },
@@ -4548,7 +4594,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Ant Gaboosh', displayName: 1 },
     ],
     stalkerchic: [
-        { name: 'Atlas Elwood', factions: ['Sinner Pawn'], displayName: 0 },
+        { name: 'Atlas Elwood', factions: ['6 Gang', 'Sinner Pawn'], displayName: 0 },
     ],
     StalwartNightmare: [
         { name: '[Deputy] Alex Night', nicknames: ['Speedster'], assumeServer: 'public' },
@@ -4640,7 +4686,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Trooper] Charles Johnson', nicknames: ['Chawa'], assumeServer: 'public' },
     ],
     sun_bae_: [
-        { name: 'Charlotte Greene-Johnson', factions: ['DoJ'], displayName: 0 },
+        { name: 'Charlotte Greene-Johnson', factions: ['HK Pawn', 'DoJ'], displayName: 0 },
     ],
     Sunni: [
         { name: 'Hilda Bulking' },
@@ -4699,13 +4745,13 @@ export const npCharacters: NpCharacters = {
     Sykkuno: [
         {
             name: 'Yuno Sykk',
-            factions: ['Casino', 'Burger Shot', '6 Gang', 'DoC', 'Gruppe6'],
+            factions: ['Casino', 'Burger Shot', '6 Gang', 'Gruppe6'],
             displayName: 1,
             assumeServer: 'whitelist',
             assumeChar: true,
         },
         { name: '[Deputy] Uno Reverse', displayName: 1 },
-        { name: '[Ranger] Yuno Sykk', factions: ['Casino', 'Burger Shot', '6 Gang', 'DoC', 'Gruppe6'], displayName: 1, assumeServer: 'public' },
+        { name: '[Ranger] Yuno Sykk', factions: ['Casino', 'Burger Shot', '6 Gang', 'Gruppe6'], displayName: 1, assumeServer: 'public' },
     ],
     Symfuhny: [
         { name: 'Simon Fuhny', displayName: 0 },
@@ -4758,7 +4804,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Officer] Eric Wong', assumeServer: 'public' },
     ],
     teaneww: [
-        { name: 'Sevyn Figurez', factions: ['Casino', 'Pawn Addicts'], displayName: 0 },
+        { name: 'Sevyn Figurez', factions: ['HK Pawn', 'Casino', 'Pawn Addicts'], displayName: 0 },
     ],
     tehbigmadbarbarian: [
         { name: '[Deputy] ? "JJ" ?', assumeServer: 'public' },
@@ -4837,7 +4883,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Pilbis Shonly' },
         { name: 'Tyler Kwando', displayName: 0 },
         { name: 'Jesse Kennedy', factions: ['Police'], displayName: 0 },
-        { name: 'Pilbis Shonley', factions: ['Pawn Addicts', 'Burger Shot', 'DoC'], displayName: 0 },
+        { name: 'Pilbis Shonley', factions: ['Pawn Addicts', 'Burger Shot'], displayName: 0 },
     ],
     TheBigXH: [
         { name: 'Jose Rodriguez', factions: ['Vagos'], nicknames: ['Lil Ese'], displayName: 3 },
@@ -4850,7 +4896,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Matteo Salerno', nicknames: [], displayName: 1 },
     ],
     thedeluxe4: [
-        { name: 'Cooper Hart', factions: ['DoC'], displayName: 0 },
+        { name: 'Cooper Hart', displayName: 0 },
     ],
     thedlinquent: [
         { name: 'Dee Linq', factions: ['Police'], displayName: 0 },
@@ -4881,7 +4927,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Jenn Bordeaux', nicknames: ['Frenchie', 'French'] },
     ],
     TheGeneralSmokey: [
-        { name: 'Tom Crann Darach', factions: ['Gruppe6'], displayName: 0 },
+        { name: 'Tom Crann Darach', factions: ['Sons of Sandy', 'Gruppe6'], displayName: 0 },
     ],
     TheGoldenDunsparce: [
         { name: 'Phueng Madee', nicknames: ['Bee'] },
@@ -4922,6 +4968,9 @@ export const npCharacters: NpCharacters = {
     ],
     TheRudyDuck: [
         { name: 'Felix Klein', displayName: 0 },
+    ],
+    TheSewerGoblin: [
+        { name: 'Parker Lane', factions: ['Obsidian'], displayName: 0 },
     ],
     TheStarRoom: [
         { name: 'Tommy Puff', nicknames: [], displayName: 1 },
@@ -4988,6 +5037,7 @@ export const npCharacters: NpCharacters = {
     ],
     Townie: [
         { name: 'Teddy Booker', factions: ['ADMC', 'Mechanic'], displayName: 1 },
+        { name: 'Arthur Ashwood', factions: ['Obsidian'], displayName: 0 },
     ],
     TPLivewire: [
         { name: 'Timmy Yougman', displayName: 0 },
@@ -5024,7 +5074,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Officer] Aspen Gray', factions: ['Police'], nicknames: [reg(/a[s$]pen\b/)] },
     ],
     trolikhd: [
-        { name: 'Lincoln Harris', factions: ['Polish'], displayName: 0 },
+        { name: 'Lincoln Harris', displayName: 0 },
     ],
     TTV_CaptMcGee1818: [
         { name: 'Leroy Smith', factions: ['SSB'], displayName: 1, assumeServer: 'public' },
@@ -5085,6 +5135,9 @@ export const npCharacters: NpCharacters = {
     uhSnow: [
         { name: '[Trooper] Jackie Snow', factions: ['Police'] },
         { name: 'Mikey Mersion', factions: ['Pawn Addicts'], displayName: 0 },
+    ],
+    umad: [
+        { name: 'Sergio Lopez', factions: ['6 Gang'], displayName: 0 },
     ],
     Umadbrahlive: [
         { name: 'Sergio Lopez', factions: ['Marabunta'] },
@@ -5166,10 +5219,13 @@ export const npCharacters: NpCharacters = {
         { name: 'Dimitri Azmanov', factions: ['SSB'], displayName: 0 },
     ],
     versa: [
-        { name: 'Carlo Marciano', factions: ['Casino', 'HK Pawn', 'Old Country'], displayName: 0 },
+        { name: 'Carlo Marciano', factions: ['Obsidian', 'Casino', 'HK Pawn', 'Old Country'], displayName: 0 },
     ],
     vertex84: [
         { name: 'Nathan Wingrove', factions: ['DoJ', 'Order'], displayName: 0 },
+    ],
+    VERTiiGOGAMING: [
+        { name: 'Bazz Kerrigan', factions: ['Sons of Sandy'], displayName: 0 },
     ],
     Vigors: [
         { name: 'Vingle Dan', factions: ['Besties'], nicknames: [], displayName: 1 },
@@ -5187,6 +5243,9 @@ export const npCharacters: NpCharacters = {
     ],
     VioletCutie: [
         { name: 'Maisie Hart', displayName: 0 },
+    ],
+    virtualgemma: [
+        { name: 'Misty Meaner', factions: ['Pawn Addicts'], displayName: 0 },
     ],
     viscosepower: [
         { name: 'Joshua "JB" Berretta', factions: ['Saints'], displayName: 1 },
@@ -5390,7 +5449,7 @@ export const npCharacters: NpCharacters = {
     ],
     xth0rek: [
         { name: 'Hank Over', factions: ['Police'], displayName: 0 },
-        { name: 'San Thorinio', factions: ['Polish', 'Gruppe6'], displayName: 0 },
+        { name: 'San Thorinio', factions: ['Gruppe6'], displayName: 0 },
     ],
     XxAshleyxX: [
         { name: 'Sparkle Lee' },
@@ -5415,6 +5474,9 @@ export const npCharacters: NpCharacters = {
     ],
     yickster: [
         { name: 'Alexandra Yang', nicknames: ['Alex'], displayName: 0 },
+    ],
+    YoDarrell: [
+        { name: 'Rayleigh Sol', factions: ['Brick House'], displayName: 0 },
     ],
     YoinksOG: [
         { name: '[Development] YoinksOG', factions: ['Development'], nicknames: ['3D', 'Clothes', 'Clothing'] },
@@ -5514,7 +5576,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Solomon Seerson' },
     ],
     Zixtah: [
-        { name: 'DJ Cooper', factions: ['Manor'], nicknames: ['DJ'], displayName: 1 },
+        { name: 'DJ Cooper', factions: ['Pawn Addicts', 'Lotus', 'Manor'], nicknames: ['DJ'], displayName: 1 },
     ],
     Zoil: [
         { name: 'Skunkz Wallace' },
@@ -5539,7 +5601,7 @@ export const npCharacters: NpCharacters = {
         { name: 'James Laughton', nicknames: ['Fall Guy'], factions: ['Independent'], displayName: 3, assumeServer: 'public' },
     ],
     zwierzaaak: [
-        { name: 'Jadwiga Adamczyk', factions: ['DoC', 'Polish', 'Gruppe6'], displayName: 0 },
-        { name: 'Janusz Adamczyk', factions: ['Polish'], displayName: 0 },
+        { name: 'Jadwiga Adamczyk', factions: ['Gruppe6'], displayName: 0 },
+        { name: 'Janusz Adamczyk', displayName: 0 },
     ],
 };
