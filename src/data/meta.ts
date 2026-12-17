@@ -38,13 +38,15 @@ export const npFactionsReal = { // map: removed spaces + converted to lower case
     degens: 'Degens',
     '6gang': '6 Gang',
     casino: 'Casino',
-    polish: 'Polish',
     nest: 'NEST',
     gruppe6: 'Gruppe6',
     slim: 'Slim',
     order: 'Order',
     locksmiths: 'Locksmiths',
     bpm: 'BPM',
+    obsidian: 'Obsidian',
+    sonsofsandy: 'Sons of Sandy',
+    lotus: 'Lotus',
     collective: 'Collective',
     '6chambers': '6Chambers',
     faceless: 'Faceless',
@@ -71,10 +73,11 @@ export const npFactions: NpFactionsReal & NpFactionsMeta = { ...npFactionsReal, 
 export type NpFactions = typeof npFactions;
 
 export type FactionRealMini = keyof NpFactionsReal;
-export type FactionRealFull = (NpFactionsReal)[FactionRealMini];
+// 'Polish' remains a character tag until the separate character sync removes it.
+export type FactionRealFull = (NpFactionsReal)[FactionRealMini] | 'Polish';
 
 export type FactionMini = keyof NpFactions;
-export type FactionFull = (NpFactions)[FactionMini];
+export type FactionFull = (NpFactions)[FactionMini] | 'Polish';
 
 export const npFactionsRealMini: FactionRealMini[] = (Object.keys(npFactionsReal) as FactionRealMini[]);
 export const npFactionsMini: FactionMini[] = (Object.keys(npFactions) as FactionMini[]);
