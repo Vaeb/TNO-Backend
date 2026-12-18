@@ -232,6 +232,7 @@ export const npCharacters: NpCharacters = {
     ],
     alexhasg2g: [
         { name: 'Liz Anya', displayName: 0 },
+        { name: 'King Corset', factions: ['DoC'], displayName: 0 },
     ],
     alexten0909: [
         { name: 'Alexander Campbell', nicknames: ['Alex'], displayName: 3, assumeServer: 'whitelist' },
@@ -469,6 +470,9 @@ export const npCharacters: NpCharacters = {
     ],
     ayubfe: [
         { name: '[EMS] Ayub Elmi', factions: ['Medical'], displayName: 2 },
+    ],
+    b00sted22: [
+        { name: 'Benny Razer', factions: ['DoJ', 'Gruppe6'], displayName: 0 },
     ],
     b_hoopla: [
         { name: '[Deputy] Bryan Davids', displayName: 2 },
@@ -833,6 +837,9 @@ export const npCharacters: NpCharacters = {
     CanadianYETI_: [
         { name: 'Tee ?', factions: ['SSB'], assumeServer: 'public' },
     ],
+    cannawhoopsass: [
+        { name: 'Gabby Brito', factions: ['Burger Shot'], displayName: 0 },
+    ],
     cannayaps: [
         { name: 'Gabby Brito', factions: ['Burger Shot'], displayName: 0 },
     ],
@@ -1061,6 +1068,9 @@ export const npCharacters: NpCharacters = {
     CodeMiko: [
         { name: 'Code Psyko', nicknames: ['CodePsyko'], displayName: 0 },
     ],
+    comfygift: [
+        { name: 'Winter Sison', factions: ['Burger Shot', 'BPM'], displayName: 0 },
+    ],
     ConfigVAL: [
         { name: '? ?', assume: 'neverNp' },
     ],
@@ -1238,6 +1248,9 @@ export const npCharacters: NpCharacters = {
         { name: 'Nino Chavez', factions: ['DoJ', 'Casino', 'Sinner Pawn', 'Faceless'] },
         { name: 'Ryan Kindle', factions: ['HOA'] },
         { name: 'Reema', nicknames: ['The "Whorelord"'] },
+    ],
+    DaveyBe: [
+        { name: 'Pip Delehan', factions: ['Sons of Sandy'], displayName: 0 },
     ],
     DavidB_NP: [
         { name: 'Vladimir "Vlad" Ivanov' },
@@ -2484,6 +2497,9 @@ export const npCharacters: NpCharacters = {
         { name: '[Deputy] George Lawson', nicknames: ['592'] },
         { name: 'Tommy Cruizer' },
         { name: 'Jamie Bee', displayName: 0 },
+    ],
+    JustKiku: [
+        { name: 'Aqua Azzaro', factions: ['Pawn Addicts'], displayName: 0 },
     ],
     JustPenchi: [
         { name: 'Casper Clock', factions: ['Prison'], nicknames: ['Plague Doctor'], displayName: 3 },
@@ -3994,7 +4010,7 @@ export const npCharacters: NpCharacters = {
     Ray__C: [
         {
             name: 'Raymond "Ray" Romanov',
-            factions: ['Habibis', 'Faceless'],
+            factions: ['Pawn Addicts', 'Habibis', 'Faceless'],
             leader: true,
             nicknames: ['Ray', reg(/\brussia/)],
             assumeChar: true,
@@ -4170,6 +4186,10 @@ export const npCharacters: NpCharacters = {
         { name: 'Chadley ?' },
         { name: 'Ryder S. Block', displayName: 0 },
         { name: 'Ezekiel "Zero" Rogaine' },
+    ],
+    sabledawnn: [
+        { name: 'Luna Purpose', factions: ['Pawn Addicts'], displayName: 0 },
+        { name: 'Delaney Wynter', factions: ['Police'], displayName: 0 },
     ],
     Saiiren: [
         { name: 'Ai "Egg" Musori', nicknames: ['Bitch'], displayName: 0 },
@@ -4979,7 +4999,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Karli Marx', factions: ['ADMC'], displayName: 0, assumeServer: 'public' },
     ],
     Thio: [
-        { name: 'Kirk Jerkems', factions: ['Clowns'], displayName: 0 },
+        { name: 'Kirk Jerkems', displayName: 0 },
     ],
     Thirteen9N: [
         { name: 'Arya Shah', displayName: 1 },
