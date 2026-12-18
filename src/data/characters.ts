@@ -3500,7 +3500,7 @@ export const npCharacters: NpCharacters = {
         { name: '[EMS] Nettie Machete', factions: ['Medical'] },
     ],
     neutreN: [
-        { name: 'Octavio Vettel', nicknames: ['Octo', 'Goofy', 'Hypergoof', 'Octane'], displayName: 3 },
+        { name: 'Octavio Vettel', nicknames: ['Octo', 'Goofy', 'Hypergoof', 'Octane'], displayName: 4 },
     ],
     NeveRossa: [
         { name: 'Dawn Hearte', factions: ['Lost MC', 'Medical'] },
