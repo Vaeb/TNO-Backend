@@ -203,6 +203,9 @@ export const npCharacters: NpCharacters = {
         { name: '[Officer] Blaine Miller', nicknames: ['Cow Killer'] },
         { name: 'Unity', nicknames: ['Cat'] },
     ],
+    ajayyp: [
+        { name: 'Lolli Harlow', factions: ['Collective'], displayName: 0 },
+    ],
     aJimmy: [
         { name: 'Jessie Benet', factions: ['HK Pawn', 'Obsidian', 'Old Country'], displayName: 0 },
     ],
@@ -477,7 +480,7 @@ export const npCharacters: NpCharacters = {
     b_hoopla: [
         { name: '[Deputy] Bryan Davids', displayName: 2 },
         { name: 'Ramello Porter', factions: ['Police'], displayName: 0 },
-        { name: 'Kenneth "Primo" McGriff', factions: ['Brick House', 'BNE'], displayName: 0 },
+        { name: 'Kenneth "Primo" McGriff', factions: ['BNE'], displayName: 0 },
     ],
     b0wditch: [
         { name: 'Gene Auber', nicknames: [], displayName: 1 },
@@ -1893,7 +1896,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Tomathy Steampipe' },
     ],
     gzx63: [
-        { name: 'Alex Tankian', factions: ['Obsidian', 'HK Pawn', 'Old Country'], displayName: 0 },
+        { name: 'Alex Tankian', displayName: 0 },
     ],
     HAchubby: [
         { name: 'Ha Chu', displayName: 0 },
@@ -1947,7 +1950,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Zahn Zias', factions: ['BNE', 'Brick House', 'Gruppe6'], displayName: 0 },
     ],
     hdjaws: [
-        { name: 'Idris Kingsley', factions: ['Collective'], displayName: 0 },
+        { name: 'Idris Kingsley', displayName: 0 },
     ],
     Hedisaurus: [
         { name: '[Ranger] Ramona Celeste', factions: ['Police'], displayName: 1, assumeServer: 'public' },
@@ -2111,6 +2114,7 @@ export const npCharacters: NpCharacters = {
     ],
     imaceinhd: [
         { name: 'Jonah Sloe', displayName: 0 },
+        { name: 'Geronimo Salazar', factions: ['Collective'], displayName: 0 },
     ],
     imblade: [
         { name: 'Jeremy Justice', factions: ['Police'], displayName: 0 },
@@ -2603,9 +2607,9 @@ export const npCharacters: NpCharacters = {
         { name: 'Lilian "Lily" Mackenzie', factions: ['GSF'] },
     ],
     Kemony: [
-        { name: 'Susie Carmichael', factions: ['Pawn Addicts', 'Burger Shot', 'Hydra Gang'], displayName: 1, assumeServer: 'whitelist' },
+        { name: 'Susie Carmichael', factions: ['Collective', 'Pawn Addicts', 'Burger Shot', 'Hydra Gang'], displayName: 1, assumeServer: 'whitelist' },
         { name: '[Ride Along] Alice Watson', displayName: 2 },
-        { name: '[Officer] Susie Carmichael', factions: ['Pawn Addicts', 'Burger Shot'], nicknames: ['Copmichael'], assumeServer: 'public' },
+        { name: '[Officer] Susie Carmichael', factions: ['Collective', 'Pawn Addicts', 'Burger Shot'], nicknames: ['Copmichael'], assumeServer: 'public' },
     ],
     Kennasofly: [
         { name: 'Jupiter Adams', displayName: 0 },
@@ -3219,7 +3223,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Deputy] Clarence Williams', displayName: 1 },
     ],
     mfWarlock: [
-        { name: 'Skipper Jones', factions: ['NEST', '6Chambers', 'Pawn Addicts'], nicknames: [], displayName: 1 },
+        { name: 'Skipper Jones', factions: ['6Chambers', 'Pawn Addicts'], nicknames: [], displayName: 1 },
     ],
     mg4r: [
         { name: 'Ricardo Venezia', factions: ['Police'], displayName: 0 },
@@ -4081,9 +4085,10 @@ export const npCharacters: NpCharacters = {
     ],
     rexs: [
         { name: 'Ricky Dallas', factions: ['Police'], displayName: 0 },
+        { name: 'Rexarius Bracchimus', factions: ['Collective'], displayName: 0 },
     ],
     Rexsair: [
-        { name: 'Rexarius Bracchimus', factions: ['Hydra Gang'], nicknames: ['Rex'], displayName: 3 },
+        { name: 'Rexarius Bracchimus', factions: ['Collective', 'Hydra Gang'], nicknames: ['Rex'], displayName: 3 },
     ],
     Reychel: [
         { name: 'Aubrey Adams', factions: ['ADMC'] },
@@ -4590,7 +4595,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Ariella Avery', factions: ['Casino', 'Police', 'Pawn Addicts'], displayName: 0 },
     ],
     SpiderPigEthan: [
-        { name: 'Marvin Chunder', factions: ['Degens', 'Burger Shot', 'HOA'], nicknames: ['Hades'], displayName: 3 },
+        { name: 'Marvin Chunder', factions: ['HOA'], nicknames: ['Hades'], displayName: 3 },
     ],
     SpitfireQG: [
         { name: 'Billy Walker', displayName: 0 },
