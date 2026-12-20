@@ -1192,7 +1192,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Demetrius "Draco" Jones', nicknames: ['DJ'] },
     ],
     d00dskoot: [
-        { name: 'Axel Crow', factions: ['Police'], displayName: 0 },
+        { name: 'Axel Crow', displayName: 0 },
     ],
     D4N1ELLE: [
         { name: 'Quimbley Hayabusa', nicknames: ['Q'], displayName: 3 },
