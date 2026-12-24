@@ -942,6 +942,9 @@ export const npCharacters: NpCharacters = {
     Chap: [
         { name: 'Bryan Chapman', nicknames: ['Chap', 'Orange'], displayName: 0, assumeChar: true },
     ],
+    Charl: [
+        { name: 'Maeve Gray', factions: ['Pawn Addicts'], displayName: 0 },
+    ],
     charli: [
         { name: 'Dee Mented', factions: ['Clowns', 'Pawn Addicts', 'Burger Shot'], displayName: 0 },
         { name: 'Georgina Williams', factions: ['Casino'], displayName: 0 },
@@ -953,7 +956,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Officer] Charlie Cox', assumeServer: 'public' },
     ],
     charlthemisfit: [
-        { name: 'Maeve Gray', factions: ['Pawn Addicts'], displayName: 0 },
+        { name: 'Maeve Gray', displayName: 0 },
     ],
     chaseanddogs: [
         { name: 'Tyler McDaniels', factions: ['DoC'], displayName: 0 },
@@ -4071,6 +4074,9 @@ export const npCharacters: NpCharacters = {
         { name: '[Deputy] Lea Nova', nicknames: ['Enforcer'] },
         { name: 'Jessie Lea Gallagah', factions: ['DoJ'], displayName: 0 },
     ],
+    RestrictedOrder: [
+        { name: 'Bailey Harvey', factions: ['DoJ', 'Gruppe6'], displayName: 0 },
+    ],
     Resurrex: [
         { name: '[Officer] Ace Crow' },
     ],
@@ -5383,7 +5389,7 @@ export const npCharacters: NpCharacters = {
     WithExtraSauce: [
         { name: '[Deputy] Budweiser Malarky', nicknames: ['Bud'], displayName: 2 },
         { name: '[Dr.] Jeffy Coldiron', factions: ['Medical'], displayName: 2 },
-        { name: 'Owen Bradshaw', factions: ['Police'], displayName: 0 },
+        { name: 'Owen Bradshaw', displayName: 0 },
     ],
     withoutSunshine: [
         { name: 'Lola Sunshine', displayName: 1 },
