@@ -235,7 +235,7 @@ export const npCharacters: NpCharacters = {
     ],
     alexhasg2g: [
         { name: 'Liz Anya', displayName: 0 },
-        { name: 'King Corset', factions: ['DoC'], displayName: 0 },
+        { name: 'King Corset', displayName: 0 },
     ],
     alexten0909: [
         { name: 'Alexander Campbell', nicknames: ['Alex'], displayName: 3, assumeServer: 'whitelist' },
@@ -480,7 +480,7 @@ export const npCharacters: NpCharacters = {
     b_hoopla: [
         { name: '[Deputy] Bryan Davids', displayName: 2 },
         { name: 'Ramello Porter', factions: ['Police'], displayName: 0 },
-        { name: 'Kenneth "Primo" McGriff', factions: ['BNE'], displayName: 0 },
+        { name: 'Kenneth "Primo" McGriff', factions: ['Brick House', 'BNE'], displayName: 0 },
     ],
     b0wditch: [
         { name: 'Gene Auber', nicknames: [], displayName: 1 },
@@ -1075,7 +1075,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Code Psyko', nicknames: ['CodePsyko'], displayName: 0 },
     ],
     comfygift: [
-        { name: 'Winter Sison', factions: ['Burger Shot', 'BPM'], displayName: 0 },
+        { name: 'Winter Sison', displayName: 0 },
     ],
     ConfigVAL: [
         { name: '? ?', assume: 'neverNp' },
@@ -2568,6 +2568,7 @@ export const npCharacters: NpCharacters = {
         { name: '[Dr.] Lucy Janis', factions: ['Medical'] },
         { name: 'Charlotte Thomas', nicknames: ['Lottie'], displayName: 3 },
         { name: 'Elena Sinclair', factions: ['Order'], displayName: 0 },
+        { name: 'Angela Peters', factions: ['Gruppe6'], displayName: 0 },
     ],
     Kate: [
         { name: 'Nancy Drew' },
@@ -4164,6 +4165,7 @@ export const npCharacters: NpCharacters = {
     ],
     royalbluesmile: [
         { name: 'Ell LeFant', displayName: 0 },
+        { name: 'Wendy Mond', factions: ['Clowns'], displayName: 0 },
     ],
     royalcreates: [
         { name: 'Wendy Thomas', displayName: 0 },
@@ -4199,8 +4201,8 @@ export const npCharacters: NpCharacters = {
         { name: 'Ezekiel "Zero" Rogaine' },
     ],
     sabledawnn: [
-        { name: 'Luna Purpose', factions: ['Pawn Addicts'], displayName: 0 },
-        { name: 'Delaney Wynter', factions: ['Police'], displayName: 0 },
+        { name: 'Luna Purpose', displayName: 0 },
+        { name: 'Delaney Wynter', displayName: 0 },
     ],
     Saiiren: [
         { name: 'Ai "Egg" Musori', nicknames: ['Bitch'], displayName: 0 },
@@ -4445,6 +4447,7 @@ export const npCharacters: NpCharacters = {
     ],
     SINCLVIR: [
         { name: 'Saint Clair', factions: ['Saints'], displayName: 0 },
+        { name: 'Sacha Sinclair', factions: ['HK Pawn', 'Old Country'], displayName: 0 },
     ],
     sips_: [
         { name: 'Tito Higgins' },
@@ -5171,7 +5174,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Sergio Lopez', factions: ['6 Gang'], displayName: 0 },
     ],
     Umadbrahlive: [
-        { name: 'Sergio Lopez', factions: ['Marabunta'] },
+        { name: 'Sergio Lopez', factions: ['6 Gang', 'Marabunta'] },
         { name: 'Leonel Martinez', factions: ['Vagos'], nicknames: ['lion'], displayName: 2 },
         { name: 'Big E', factions: ['SSB'], nicknames: ['Big L'], displayName: 0 },
     ],
