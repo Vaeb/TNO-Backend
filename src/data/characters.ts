@@ -242,6 +242,9 @@ export const npCharacters: NpCharacters = {
         { name: '[Officer] Jeff Boiardi' },
         { name: '[Officer] Alex Campbell', assumeServer: 'public' },
     ],
+    Aliythia: [
+        { name: 'Alotta Moné', displayName: 0 },
+    ],
     Alisha: [
         { name: 'Alisha Wuornos' },
     ],
