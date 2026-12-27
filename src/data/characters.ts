@@ -252,7 +252,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Alice Liddell', factions: ['Police'], displayName: 0 },
     ],
     alliumm: [
-        { name: 'Alice Liddell', factions: ['Police'], displayName: 0 },
+        { name: 'Alice Liddell', displayName: 0 },
     ],
     Alonelyhawk: [
         { name: '[Deputy] Allison Thomas', factions: ['DoJ'] },
@@ -475,7 +475,7 @@ export const npCharacters: NpCharacters = {
         { name: '[EMS] Ayub Elmi', factions: ['Medical'], displayName: 2 },
     ],
     b00sted22: [
-        { name: 'Benny Razer', factions: ['DoJ', 'Gruppe6'], displayName: 0 },
+        { name: 'Benny Razer', displayName: 0 },
     ],
     b_hoopla: [
         { name: '[Deputy] Bryan Davids', displayName: 2 },
@@ -841,7 +841,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Tee ?', factions: ['SSB'], assumeServer: 'public' },
     ],
     cannawhoopsass: [
-        { name: 'Gabby Brito', factions: ['Burger Shot'], displayName: 0 },
+        { name: 'Gabby Brito', displayName: 0 },
     ],
     cannayaps: [
         { name: 'Gabby Brito', factions: ['Burger Shot'], displayName: 0 },
@@ -2486,7 +2486,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Mercy Peggers' },
     ],
     JustAnotherBro: [
-        { name: 'Angus Oblong II', factions: ['Clowns'], displayName: 0 },
+        { name: 'Angus Oblong II', displayName: 0 },
     ],
     JustDurant: [
         { name: 'Toni Balbani', displayName: 0 },
@@ -4095,7 +4095,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Rexarius Bracchimus', factions: ['Collective'], displayName: 0 },
     ],
     Rexsair: [
-        { name: 'Rexarius Bracchimus', factions: ['Collective', 'Hydra Gang'], nicknames: ['Rex'], displayName: 3 },
+        { name: 'Rexarius Bracchimus', factions: ['Hydra Gang'], nicknames: ['Rex'], displayName: 3 },
     ],
     Reychel: [
         { name: 'Aubrey Adams', factions: ['ADMC'] },
@@ -4165,7 +4165,7 @@ export const npCharacters: NpCharacters = {
     ],
     royalbluesmile: [
         { name: 'Ell LeFant', displayName: 0 },
-        { name: 'Wendy Mond', factions: ['Clowns'], displayName: 0 },
+        { name: 'Wendy Mond', displayName: 0 },
     ],
     royalcreates: [
         { name: 'Wendy Thomas', displayName: 0 },
@@ -4270,7 +4270,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Arush "Speedy" Patel Santana', factions: ['Brick Bois', 'Brick House'], nicknames: [], displayName: 1 },
     ],
     SayeedBlack: [
-        { name: 'Arush Patel "Speedy" Santana', factions: ['Brick Bois', 'Brick House'], nicknames: ['El Jefe'] },
+        { name: 'Arush Patel "Speedy" Santana', nicknames: ['El Jefe'] },
         { name: '[Deputy] Sayeed White', nicknames: ['Mr. White'], displayName: 2 },
     ],
     scenri: [
@@ -4604,7 +4604,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Ariella Avery', factions: ['Casino', 'Police', 'Pawn Addicts'], displayName: 0 },
     ],
     SpiderPigEthan: [
-        { name: 'Marvin Chunder', factions: ['HOA'], nicknames: ['Hades'], displayName: 3 },
+        { name: 'Marvin Chunder', factions: ['Degens', 'Burger Shot', 'HOA'], nicknames: ['Hades'], displayName: 3 },
     ],
     SpitfireQG: [
         { name: 'Billy Walker', displayName: 0 },
@@ -5174,7 +5174,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Sergio Lopez', factions: ['6 Gang'], displayName: 0 },
     ],
     Umadbrahlive: [
-        { name: 'Sergio Lopez', factions: ['6 Gang', 'Marabunta'] },
+        { name: 'Sergio Lopez', factions: ['Marabunta'] },
         { name: 'Leonel Martinez', factions: ['Vagos'], nicknames: ['lion'], displayName: 2 },
         { name: 'Big E', factions: ['SSB'], nicknames: ['Big L'], displayName: 0 },
     ],
