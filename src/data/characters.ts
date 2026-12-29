@@ -918,7 +918,7 @@ export const npCharacters: NpCharacters = {
     ],
     CazeyTV: [
         { name: 'Sam Simmons', factions: ['Hydra Gang'], displayName: 0 },
-        { name: '[Trooper] Jeffrey Bones', displayName: 2 },
+        { name: '[Trooper] Jeffrey Bones', factions: ['Police'], displayName: 2 },
     ],
     CbasRP: [
         { name: 'Cbas ?' },
@@ -4604,7 +4604,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Kray-Tor Skullfondler', factions: ['HOA'] },
     ],
     spicybarbie: [
-        { name: 'Ariella Avery', factions: ['Casino', 'Police', 'Pawn Addicts'], displayName: 0 },
+        { name: 'Ariella Avery', factions: ['Casino', 'Pawn Addicts'], displayName: 0 },
     ],
     SpiderPigEthan: [
         { name: 'Marvin Chunder', factions: ['Degens', 'Burger Shot', 'HOA'], nicknames: ['Hades'], displayName: 3 },
