@@ -1605,7 +1605,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Ophelia Quinn', nicknames: ['Ophie'] },
         { name: 'Odiment Sparrow' },
         { name: '[EMS] Orianna "Ori" Frost', factions: ['Medical'], nicknames: ['Olive'] },
-        { name: 'Clementine Rackham', factions: ['Police'], displayName: 0 },
+        { name: 'Clementine Rackham', displayName: 0 },
     ],
     Familybanter: [
         { name: '[Dr.] Jayce Petra', factions: ['Medical'], displayName: 0 },
