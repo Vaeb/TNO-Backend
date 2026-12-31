@@ -658,7 +658,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Billy Thorne', nicknames: [], displayName: 0 },
     ],
     blokeowski: [
-        { name: 'Colton Fleetwood', factions: ['Police'], displayName: 0 },
+        { name: 'Colton Fleetwood', displayName: 0 },
     ],
     BLooD_MoNeY_: [
         { name: '[Lawyer] Griz ?', displayName: 1 },
@@ -1000,7 +1000,7 @@ export const npCharacters: NpCharacters = {
         { name: 'Baada Ka', factions: ['GSF'], nicknames: ['Chief'], displayName: 3, assume: 'assumeNpNoOther' },
     ],
     chillypanda: [
-        { name: 'Lilly Bogorov', factions: ['Pawn Addicts'], displayName: 0 },
+        { name: 'Lilly Bogorov', factions: ['6Chambers', 'Pawn Addicts'], displayName: 0 },
     ],
     Chitman: [
         { name: 'Jax Fury', displayName: 0 },
@@ -1937,7 +1937,7 @@ export const npCharacters: NpCharacters = {
     ],
     Harry: [
         { name: 'Harry Brown', factions: ['Brick House', 'Degens'] },
-        { name: '[Deputy] Kevin Little', nicknames: ['Lil Kev', 'Kev'], displayName: 2 },
+        { name: '[Deputy] Kevin Little', factions: ['Police'], nicknames: ['Lil Kev', 'Kev'], displayName: 2 },
     ],
     HasanAbi: [
         { name: 'Humberto Antonio Donato Pecorino', nicknames: ['Don', 'Donnie', reg(/\bOva[h']? here\b/)], displayName: 5 },
@@ -2110,6 +2110,9 @@ export const npCharacters: NpCharacters = {
         { name: 'Bob Moss', displayName: 0 },
         { name: 'Robyn Banks', factions: ['Police'], displayName: 0 },
         { name: 'Maya Culpa', factions: ['DoC'], displayName: 0 },
+    ],
+    ILoveMyGirlfriend: [
+        { name: 'Theodore Burton', factions: ['Brick House'], displayName: 0 },
     ],
     ILYCappiCat: [
         { name: 'SunMoon Lee', displayName: 1 },
@@ -5325,6 +5328,7 @@ export const npCharacters: NpCharacters = {
     ],
     wakewilder: [
         { name: 'Jebediah "Beef" von Wunder', factions: ['Casino', 'DoJ', 'Gruppe6'], displayName: 0 },
+        { name: 'Craig Katana', factions: ['Police'], displayName: 0 },
     ],
     walnutcast: [
         { name: '[Deputy] Brick James', displayName: 1 },
