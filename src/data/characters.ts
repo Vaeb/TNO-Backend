@@ -2948,6 +2948,9 @@ export const npCharacters: NpCharacters = {
     Lisilsanya: [
         { name: '[EMS] Lei Sanya', factions: ['Medical'], nicknames: ['Lasagna'], displayName: 0 },
     ],
+    literalbear: [
+        { name: 'Russell Harlan', factions: ['Sons of Sandy'], displayName: 0 },
+    ],
     LJHUNCHO: [
         { name: 'Leon Johnson', nicknames: ['LJ'], displayName: 0 },
     ],
